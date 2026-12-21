@@ -82,7 +82,7 @@ const Solves = () => {
                 <div className="wBox2">
                     <div className="line" ref={l4}></div>
                     <h2 className="headText2">HACKER RANK</h2>
-                    <div className="mainText">HackerRank was my initial platform for coding practice as it is best for beginners. I achieved a 5-star <span className="special">Problem Solving Badge</span>, a 4-star <span className="special">Java Programming Badge</span>, and a 2-star C Language badge. Additionally, I have earned several certificates, highlighting my proficiency, consistency and commitment to continuous learning. <a href="https://www.hackerrank.com/profile/kunalhere1234" target='_blank' rel="noreferrer">Visit Profile</a></div>
+                    <div className="mainText">HackerRank was my initial platform for coding practice as it is best for beginners. I achieved a 5-star <span className="special">Problem Solving Badge</span>, a 4-star <span className="special">Java Programming Badge</span>, and a 3-star SQL badge. Additionally, I have earned several certificates, highlighting my proficiency, consistency and commitment to continuous learning. <a href="https://www.hackerrank.com/profile/kunalhere1234" target='_blank' rel="noreferrer">Visit Profile</a></div>
                 </div>
                 </div>
             </div>
