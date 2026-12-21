@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import './home.css'
 import MyPic from './Images/mypic3y.jpg'
-import resume from './Images/resumeOL.pdf';
+import resume from './Images/kunal_rajput_fr.pdf';
 // import MyPic from './Images/mypic2.jpg'
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
@@ -43,7 +43,7 @@ const Home = () => {
         <div ref={heading} className="heading">
           <h1 className='hiClass'style={{ fontSize: '1.5em' }}>Hi, I am</h1><h1 style={{ fontSize: '2.6em' }}>Kunal Rajput</h1>
         </div>
-        <p className='myintro'>A Result-Oriented Web Developer building and managing Websites and Web Applications that leads to the success of the overall product.</p>
+        <p className='myintro'>Result-oriented developer with a strong foundation in software development, artificial intelligence, and problem-solving. Experienced in building scalable web applications and AI-powered tools, with a passion for creating efficient, innovative, and user-friendly digital solutions.</p>
         <div className="btns" style={{ display: 'flex' }}>
           <a href={resume}>
           <button className='resume-button almendra-regular'>Open Resume</button>
